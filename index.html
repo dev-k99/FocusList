@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusList · Tasks that stick</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Daily focus</p>
+      <h1>Keep your tasks tidy</h1>
+      <p class="lede">Add, finish, and celebrate small wins with a calm, responsive todo list that saves automatically.</p>
+    </div>
+  </header>
+
+  <main class="shell" aria-live="polite">
+    <section class="panel" aria-label="Create and manage tasks">
+      <form id="task-form" class="task-form">
+        <label class="field" for="task-input">
+          <span class="field__label">Add a task</span>
+          <div class="field__control">
+            <input id="task-input" name="task" type="text" placeholder="e.g. Finish wireframes, book flights..." autocomplete="off" required aria-required="true">
+            <button type="submit" class="btn primary">Add task</button>
+          </div>
+        </label>
+      </form>
+
+      <div class="toolbar" aria-label="Task filters">
+        <div class="segmented" role="group" aria-label="Filter tasks">
+          <button type="button" class="segmented__btn is-active" data-filter="all">All</button>
+          <button type="button" class="segmented__btn" data-filter="active">Active</button>
+          <button type="button" class="segmented__btn" data-filter="completed">Completed</button>
+        </div>
+        <div class="toolbar__actions">
+          <button type="button" class="btn ghost" id="complete-all">Complete all</button>
+          <button type="button" class="btn ghost" id="clear-completed">Clear completed</button>
+        </div>
+      </div>
+
+      <ul id="task-list" class="task-list" aria-label="Task list"></ul>
+
+      <div class="footer-bar">
+        <p id="task-count" class="muted" aria-live="polite"></p>
+        <p id="toast" class="toast" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footnote">
+    <p>Local-first, keyboard-friendly, and built with love.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
