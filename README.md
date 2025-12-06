@@ -1,11 +1,11 @@
 # FocusList: Tasks That Stick
 
-![FocusList Screenshot]
-![alt text](focus-list.png)
+
+![App Preview](screenshots/focus-list.png)
 
 A calm, responsive todo list app built with vanilla HTML, CSS, and JavaScript. It helps users add, manage, and celebrate small wins with automatic local storage saving. Local-first design ensures privacy and offline access.
 
-Live Demo: [https://your-username.github.io/focuslist-todo-app/](https://your-username.github.io/focuslist-todo-app/) <!-- Update with your GitHub Pages URL after Step 4 -->
+Live Demo: https://dev-k99.github.io/FocusList/
 
 ## Features
 - **Add Tasks**: Quickly add new tasks with a simple form.
@@ -46,8 +46,8 @@ git clone https://github.com/dev-k99/FocusList
 
 ## Screenshots
 
-- Home View: ![Home]!![alt text](home-view.png)
-- Adding Task: ![Adding]![alt text](add-tasks.png)
+![Home View](screenshots/home-view.png)
+![Adding Task](screenshots/add-tasks.png)
 
 ## Development Notes
 - **Storage Key**: Tasks are stored under `focuslist:tasks:v1` in localStorage.
